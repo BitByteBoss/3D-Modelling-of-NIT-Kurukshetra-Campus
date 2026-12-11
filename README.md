@@ -57,29 +57,41 @@ The project combines geospatial analysis, building modelling, spatial representa
 
 ## 🖼️ Project Gallery
 
-### Campus Overview
-![Campus Overview](Images/campus_overview.png)
+### Administration Building
+![Administration Building](https://github.com/BitByteBoss/3D-Modelling-of-NIT-Kurukshetra-Campus/blob/main/Campus%20Photos/Administration%20Building.png)
 
-### 3D Building Models
-![3D Building Models](Images/3d_buildings.png)
+### Main Gate
+![Main Gate](https://github.com/BitByteBoss/3D-Modelling-of-NIT-Kurukshetra-Campus/blob/main/Campus%20Photos/Main%20Gate.png)
 
-### SketchUp Model
-![SketchUp Model](Images/sketchup_model.png)
+### Senate Hall
+![Senate Hall](https://github.com/BitByteBoss/3D-Modelling-of-NIT-Kurukshetra-Campus/blob/main/Campus%20Photos/Senate%20hall.png)
 
-### Enscape Rendering
-![Enscape Rendering](Images/enscape_render.png)
+### Library
+![Library](https://github.com/BitByteBoss/3D-Modelling-of-NIT-Kurukshetra-Campus/blob/main/Campus%20Photos/Library.png)
 
 ---
 
 ## 🎥 Project Demonstration
 
-### Video 1 – Complete Campus 3D Visualization
+### Video 1
 
-[▶ Watch Campus 3D Visualization](Videos/campus_visualization.mp4)
+[▶ Watch Campus 3D Visualization](https://drive.google.com/file/d/104Nu6kGXneCzgQ4ERfiF8T_u31Ug3WSo/view?usp=sharing)
 
-### Video 2 – 3D Building Modelling and Rendering
+### Video 2
 
-[▶ Watch 3D Modelling Demonstration](Videos/3d_modelling.mp4)
+[▶ Watch 3D Modelling Demonstration](https://drive.google.com/file/d/1MnggU4Oa9sjItDl1mZVjsyDWjMAgM4fN/view?usp=sharing)
+
+### Video 3
+
+[▶ Watch 3D Modelling Demonstration](https://drive.google.com/file/d/1stksfrU2GOeAT9gkkQu0lbh819IjMeX0/view?usp=sharing)
+
+### Video 4
+
+[▶ Watch 3D Modelling Demonstration](https://drive.google.com/file/d/1_LxOjQwQuUFxkz1gDLfBACG2LH8LDBUD/view?usp=sharing)
+
+### Video 5
+
+[▶ Watch 3D Modelling Demonstration](https://drive.google.com/file/d/1isf39bdtskO285fBq9M1fakIAyrjWAeq/view?usp=sharing)
 
 
 ---
@@ -107,32 +119,6 @@ The project combines geospatial analysis, building modelling, spatial representa
 
 ---
 
-## 📂 Repository Structure
-
-```text
-3D-Visualization-NIT-KKR/
-│
-├── README.md
-│
-├── Images/
-│   ├── campus_overview.png
-│   ├── 3d_buildings.png
-│   ├── sketchup_model.png
-│   └── enscape_render.png
-│
-├── Videos/
-│   ├── campus_visualization.mp4
-│   └── 3d_modelling.mp4
-│
-├── Project_Files/
-│   ├── AutoCAD/
-│   ├── ArcGIS/
-│   ├── ArcScene/
-│   └── SketchUp/
-│
-└── Documentation/
-    └── Project_Report.pdf
-```
 
 ---
 
